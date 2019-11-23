@@ -1,4 +1,4 @@
-# [Version 0.1.0](https://api.github.com/repos/ExtendedXmlSerializer/NextRelease/releases/21686760)
+# [Version 0.1.0](https://github.com/ExtendedXmlSerializer/NextRelease/releases/tag/0.1.0)
 > 11/22/2019 7:17:25 PM UTC
 ##### `0.1.0`
 
@@ -12,7 +12,7 @@
 - Adjusted build scripts to be more generalized [#1](https://github.com/ExtendedXmlSerializer/NextRelease/pull/1) ( [Mike-EEE](https://github.com/Mike-EEE) )
 
 
-# [NEXTRELEASE of AWESOME v1.0.2](https://api.github.com/repos/ExtendedXmlSerializer/NextRelease/releases/21690006)
+# [NEXTRELEASE of AWESOME v1.0.2](https://github.com/ExtendedXmlSerializer/NextRelease/releases/tag/1.0.2)
 > 11/22/2019 3:46:52 PM UTC
 ##### `1.0.2`
 
@@ -20,7 +20,7 @@
 - Fixed build script. [#11](https://github.com/ExtendedXmlSerializer/NextRelease/pull/11) ( [Mike-EEE](https://github.com/Mike-EEE) )
 
 
-# [NEXTRELEASE of AWESOME v1.0.1](https://api.github.com/repos/ExtendedXmlSerializer/NextRelease/releases/21689148)
+# [NEXTRELEASE of AWESOME v1.0.1](https://github.com/ExtendedXmlSerializer/NextRelease/releases/tag/1.0.1)
 > 11/22/2019 3:20:26 PM UTC
 ##### `1.0.1`
 
@@ -28,7 +28,7 @@
 - Fixed Build Script [#10](https://github.com/ExtendedXmlSerializer/NextRelease/pull/10) ( [Mike-EEE](https://github.com/Mike-EEE) )
 
 
-# [Version 1.0.0](https://api.github.com/repos/ExtendedXmlSerializer/NextRelease/releases/21688545)
+# [Version 1.0.0](https://github.com/ExtendedXmlSerializer/NextRelease/releases/tag/1.0.0)
 > 11/22/2019 3:03:43 PM UTC
 ##### `1.0.0`
 
