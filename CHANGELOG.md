@@ -1,5 +1,5 @@
-# [Version 0.1.0!!!!!!!!!!!!!!!](https://github.com/ExtendedXmlSerializer/NextRelease/releases/tag/0.1.0)
-> 11/22/2019 7:17:25 PM UTC
+# [Version 0.1.0](https://github.com/ExtendedXmlSerializer/NextRelease/releases/tag/0.1.0)
+> 11/22/19 7:17:25 PM UTC
 ##### `0.1.0`
 
 #### &#128640; New Features 
@@ -13,7 +13,7 @@
 
 
 # [NEXTRELEASE of AWESOME v1.0.2](https://github.com/ExtendedXmlSerializer/NextRelease/releases/tag/1.0.2)
-> 11/22/2019 3:46:52 PM UTC
+> 11/22/19 3:46:52 PM UTC
 ##### `1.0.2`
 
 #### &#128027; Bug Fixes 
@@ -21,7 +21,7 @@
 
 
 # [NEXTRELEASE of AWESOME v1.0.1](https://github.com/ExtendedXmlSerializer/NextRelease/releases/tag/1.0.1)
-> 11/22/2019 3:20:26 PM UTC
+> 11/22/19 3:20:26 PM UTC
 ##### `1.0.1`
 
 #### &#128027; Bug Fixes 
@@ -29,10 +29,11 @@
 
 
 # [Version 1.0.0](https://github.com/ExtendedXmlSerializer/NextRelease/releases/tag/1.0.0)
-> 11/22/2019 3:03:43 PM UTC
+> 11/22/19 3:03:43 PM UTC
 ##### `1.0.0`
 
 #### &#128165; Breaking Changes &#128561; 
 - Introduced a breaking change. &#128542; [#8](https://github.com/ExtendedXmlSerializer/NextRelease/pull/8) ( [Mike-EEE](https://github.com/Mike-EEE) )
+
 
 
